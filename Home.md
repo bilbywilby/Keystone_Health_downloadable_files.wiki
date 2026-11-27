@@ -406,3 +406,8 @@ security_officer:
 ---
 
 > *"Stay organized. Document everything. You have federal rights—use them."*
+## Recent repository maintenance
+
+- Updated the CMS and dispatch-work-order tests; `pytest -q` reported **20 passed**.
+- Removed accidentally tracked Python bytecode and added ignore rules for Python cache files.
+- Latest repository maintenance commit: `3e9895f` (`chore: ignore Python bytecode caches`).
