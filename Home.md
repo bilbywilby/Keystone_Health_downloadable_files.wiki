@@ -406,6 +406,7 @@ security_officer:
 ---
 
 > *"Stay organized. Document everything. You have federal rights—use them."*
+
 ## Recent repository maintenance
 
 - Updated the CMS and dispatch-work-order tests; `pytest -q` reported **20 passed**.
